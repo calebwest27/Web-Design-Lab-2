@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+	<title>Tech Fest 2026</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header>
+<h1>Tech Fest 2026</h1>
+</header>
+
+<nav>
+    <a href="#schedule">Schedule</a>
+	<a href="#speakers">Speakers</a>
+	<a href="#registration">Register</a>
+	<a href="#contact">Contact</a>
+</nav>
+
+<section id="schedule">
+    <h2>Event Schedule</h2>
+	<table>
+		<thead>
+			<tr>
+				<th>Time</th>
+				<th>Event</th>
+				<th>Location</th>
+			</tr>
+		</thead>
+		
+		<tbody>
+			<tr>
+				<td>9:00 AM</td>
+				<td>Opening Ceremony</td>
+				<td>Simmons Hall A and B</td>
+			</tr>
+			
+			<tr>
+				<td>10:00 AM</td>
+				<td>Begin Coding</td>
+				<td>BTC, WSC, SBC</td>
+			</tr>
+			
+			<tr>
+				<td>12:00 PM</td>
+				<td>Lunch</td>
+				<td>Kresge Dining Hall in SGH</td>
+			</tr>
+			
+			<tr>
+				<td>1:00 PM</td>
+				<td>Open Area Learning and Coding</td>
+				<td>BTC, WSC, SBC</td>
+			</tr>
+			
+			<tr>
+				<td>5:00 PM</td>
+				<td>Dinner</td>
+				<td>Kresge Dining Hall in SGH</td>
+			</tr>
+			
+			<tr>
+				<td>6:00 PM</td>
+				<td>Finish Projects</td>
+				<td>BTC, WSC, SBC</td>
+			</tr>
+			
+			<tr>
+				<td>7:30 PM</td>
+				<td>Project Demonstrations</td>
+				<td>Simmons Hall A and B</td>
+			</tr>
+				
+			<tr>
+				<td>8:00 PM</td>
+				<td>Closing Ceremony</td>
+				<td>Simmons Hall A and B</td>
+			</tr>
+				
+			<tr>
+				<td>9:00 PM</td>
+				<td>Conclude Event</td>
+				<td>Simmons Hall A and B</td>
+			</tr>
+		</tbody>
+	</table>
+</section>
+
+<section id="speakers">
+    <h2>Speakers / Guests</h2>
+	
+	<article>
+		<img src="justuslab2.jpg" alt="Dr. Justus">
+		<h3>Dr. Justus</h3>
+		<p>Head of CS Dept. at JBU</p>
+	</article>
+	
+	<article>
+		<img src="hepsibalab2.jpg" alt="Dr. Hepsiba">
+		<h3>Dr. Hepsiba</h3>
+		<p>Associate Prof. in CS at JBU</p>
+	</article>
+	
+	<article>
+		<img src="gilmourlab2.jpg" alt="Dr. Gilmour">
+		<h3>Dr. Gilmour</h3>
+		<p>Prof. of EE and CS Classes at JBU</p>
+	</article>
+	
+</section>
+
+<section id="registration">
+    <h2>Registration</h2>
+	
+	<form id="registration-form">
+		<label for="full-name">Full Name</label>
+		<input type="text" id="full-name" name="full-name" required>
+		
+		<label for="student-id">Student ID</label>
+		<input type="text" id="student-id" name="student-id" required>
+		
+		<label for="email">Email</label>
+		<input type="email" id="email" name="email" required>
+		
+		<label for="track">Choose a Track</label>
+		
+		<select id="track" name="track" required>
+			<option value="">-- Select One --</option>
+			<option value="cs">Computer Science</option>
+			<option value="ai">AI</option>
+			<option value="game">Game Design</option>
+			<option value="cyber">Cybersecurity</option>
+			<option value="double">Double Major</option>
+			<option value="unsure">Not Sure</option>
+		</select>
+		
+		<button type="submit">Submit Registration</button>
+		<p id="form-message"></p>
+		
+	</form>
+</section>
+
+<footer id="contact">
+    <p>Contacts: westc@jbu.edu || (913)-201-8993</p>
+</footer>
+</body>
+</html>
